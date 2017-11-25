@@ -1,5 +1,20 @@
 ##LikeUberPosition
 
-Using Bootstrap, AngularJS, Express, MongoDB, Node.JS, RESTful API to implement a full-stack web application.
+###Tech in this project
+Front-end: Bootstrap, AngularJS
+Back-end:  Express, MongoDB, Node.JS, RESTful API
 
-This is a simple full-stack application which run on a Express NodeJS server and fetch data from MongoDB in RESTful API. The front-end using AngularJS and Bootstrap to present. It can ADD,DELETE,UPDATE and READ positions { titile:String, latitude:String, altitude:String } like this:
+###Installation / Requirements
+Express
+Node.JS
+
+###Usage
+This is a simple full-stack web application. The points data are stored in MongoDB (Mlab) and can be fetched with RESTful API. Server is provide by Node.JS server(Express). 
+We can ADD,DELETE,UPDATE and READ position(s) like this:
+
+###Database Schema
+{ 
+ titile:String, 
+ latitude:String, 
+ altitude:String 
+}
